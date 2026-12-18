@@ -261,6 +261,7 @@ Gosto de projetos que envolvam investigação, raciocínio lógico e resolução
 
 ---
 
+
 ## 📫 Vamos conversar?
 
 Tenho interesse em oportunidades e projetos relacionados a:
@@ -272,12 +273,20 @@ Tenho interesse em oportunidades e projetos relacionados a:
 - DevOps e Cloud
 - Inteligência Artificial e LLMs
 
-\<p align="center">   \<a href="[https://github.com/MariaAndrade-25](https://github.com/MariaAndrade-25)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="SEU_LINK_DO_LINKEDIN">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/MariaAndrade-25">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="SEU_LINK_DO_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<i>Learning by building. Improving through challenges.\</i>
-\</p>
+<p align="center">
+  <i>Learning by building. Improving through challenges.</i>
+</p>
 
-\<p align="center">
-&#x20; 🚀 Building. Learning. Improving.
-\</p>
+<p align="center">
+  🚀 Building. Learning. Improving.
+</p>
+
