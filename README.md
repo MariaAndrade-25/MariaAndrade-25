@@ -2,18 +2,23 @@
 
 ### Software Engineering | Backend | Python | C | Automation
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&center=true&vCenter=true&width=700&lines=Software+Development;Backend+%7C+Python+%7C+C;APIs+%7C+Automation+%7C+Data;Building+solutions+through+code](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=21\&pause=1000\&center=true\&vCenter=true\&width=700\&lines=Software+Development;Backend+%7C+Python+%7C+C;APIs+%7C+Automation+%7C+Data;Building+solutions+through+code)" alt="Typing SVG" />
-\</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/MariaAndrade-25](https://github.com/MariaAndrade-25)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-MariaAndrade--25-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-MariaAndrade--25-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="SEU_LINK_DO_LINKEDIN">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&center=true&vCenter=true&width=700&lines=Software+Development;Backend+%7C+Python+%7C+C;APIs+%7C+Automation+%7C+Data;Building+solutions+through+code"
+    alt="Typing SVG"
+  />
+</p>
+
+
+<p align="center">
+  <a href="https://github.com/MariaAndrade-25">
+    <img src="https://img.shields.io/badge/GitHub-MariaAndrade--25-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="SEU_LINK_DO_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 
@@ -42,29 +47,31 @@ Atualmente, venho desenvolvendo projetos que conectam programação a problemas 
 
 ## 🛠️ Tecnologias e ferramentas
 
+
 ### Linguagens
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,c,sql,html,css,javascript](https://skillicons.dev/icons?i=python,c,sql,html,css,javascript)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,html,css,javascript" alt="Linguagens" />
+</p>
 
 ### Backend e bancos de dados
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=flask,postgresql,mysql](https://skillicons.dev/icons?i=flask,postgresql,mysql)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flask,postgresql,mysql" alt="Backend e bancos de dados" />
+</p>
 
 ### Ferramentas e infraestrutura
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode,docker,bash](https://skillicons.dev/icons?i=git,github,linux,vscode,docker,bash)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker,bash" alt="Ferramentas" />
+</p>
 
 ### Explorando atualmente
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,python,docker,postgresql](https://skillicons.dev/icons?i=aws,python,docker,postgresql)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,python,docker,postgresql" alt="Tecnologias em estudo" />
+</p>
+
 
 **Áreas de interesse:** Backend • Software Engineering • Automation • APIs • Data Processing • DevOps • Cloud • AI Engineering
 
