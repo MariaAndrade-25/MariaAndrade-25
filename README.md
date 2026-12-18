@@ -274,4 +274,3 @@ Tenho interesse em oportunidades e projetos relacionados a:
 \<p align="center">
 &#x20; 🚀 Building. Learning. Improving.
 \</p>
-
